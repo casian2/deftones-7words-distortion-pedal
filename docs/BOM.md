@@ -36,7 +36,7 @@ Machine-readable CSV version: [`BOM_seven_words_drive.csv`](BOM_seven_words_driv
 | `R5, R11, R17, R18` | `10k` | 4 | \$0.015 | \$0.06 | 0.28 | Tayda / TME (`10K 1/4W 1%`) | Stage 2 stopper, Stage 3 shunt, `VREF` divider |
 | `R7, R8B, R14` | `100k` | 3 | \$0.015 | \$0.05 | 0.21 | Tayda / TME (`100K 1/4W 1%`) | Stage 2 feedback, clip DC bias, output pulldown |
 | `R9` | `6.8k` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`6.8K 1/4W 1%`) | Marshall FMV tone-stack slope resistor |
-| `R12` | `33k` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`33K 1/4W 1%`) | Stage 3 EQ recovery feedback (`+12.7 dB`) |
+| `R12` | `15k` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`15K 1/4W 1%`) | Stage 3 EQ recovery feedback (`+8.0 dB` high-headroom) |
 | `R13` | `1k` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`1K 1/4W 1%`) | Output series protection |
 | `R15` | `47Ω` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`47R 1/4W 1%`) | Power rail RC filter (`fc = 35.2 Hz`) |
 | `R16` | `4.7k` | 1 | \$0.015 | \$0.02 | 0.07 | Tayda / TME (`4.7K 1/4W 1%`) | Status LED current limiter (`~1.4 mA`) |

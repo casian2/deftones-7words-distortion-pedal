@@ -55,6 +55,7 @@ def run_ac_sweep(base_net: str, params: dict, fat_mode: bool, tmpdir: str, tag: 
     out_dat = os.path.join(tmpdir, f"ac_{tag}.dat")
     deck = f"""{net}
 
+.options rshunt=1e10
 .control
   set wr_vecnames
   set wr_singlescale
@@ -138,7 +139,7 @@ def main():
         f_tight, g_tight, eq_base, _ = run_ac_sweep(base_net, {}, False, tmpdir, "tight")
         f_fat, g_fat, _, _ = run_ac_sweep(base_net, {}, True, tmpdir, "fat")
 
-        _, _, eq_mid_lo, _ = run_ac_sweep(base_net, {"MID_POS": 0.20}, False, tmpdir, "mid_lo")
+        _, _, eq_mid_lo, _ = run_ac_sweep(base_net, {"MID_POS": 0.05}, False, tmpdir, "mid_lo")
         _, _, eq_mid_hi, _ = run_ac_sweep(base_net, {"MID_POS": 0.95}, False, tmpdir, "mid_hi")
         _, _, eq_treb_hi, _ = run_ac_sweep(base_net, {"TREB_POS": 0.95}, False, tmpdir, "treb_hi")
         _, _, eq_treb_lo, _ = run_ac_sweep(base_net, {"TREB_POS": 0.15}, False, tmpdir, "treb_lo")
@@ -237,7 +238,7 @@ def main():
     # Panel 2: Marshall FMV 3-Band EQ Sweeps
     ax2.semilogx(f_tight, eq_base, color="#181D26", lw=2.5, label='Baseline "7 Words" EQ (B=6.0, M=6.5, T=6.5)')
     ax2.semilogx(f_tight, eq_mid_hi, color="#D92626", lw=1.9, label="MID Maxed (M=9.5 — Forward Punch)")
-    ax2.semilogx(f_tight, eq_mid_lo, color="#2563EB", lw=1.9, ls="--", label="MID Scooped (M=2.0 — Nu-Metal Scoop)")
+    ax2.semilogx(f_tight, eq_mid_lo, color="#2563EB", lw=1.9, ls="--", label="MID Scooped (M=0.5 — Nu-Metal Scoop)")
     ax2.semilogx(f_tight, eq_treb_hi, color="#EA580C", lw=1.7, ls="-.", label="TREBLE Maxed (T=9.5 — Pick Bite)")
     ax2.semilogx(f_tight, eq_treb_lo, color="#64748B", lw=1.6, ls=":", label="TREBLE Dark (T=1.5 — Warm Top-End)")
     ax2.fill_between(f_tight, eq_mid_lo, eq_mid_hi, color="#D92626", alpha=0.07)
@@ -250,7 +251,7 @@ def main():
     ax2.annotate(
         f"B10K MID Authority @ 650 Hz\n{eq650_lo:.1f} dB → {eq650_hi:.1f} dB (Δ +{eq650_hi - eq650_lo:.1f} dB)",
         xy=(650.0, eq650_lo),
-        xytext=(150.0, -10.8),
+        xytext=(1350.0, -11.2),
         fontsize=8.5,
         fontweight="bold",
         color="#1E293B",
@@ -272,7 +273,7 @@ def main():
     ax2.set_xlabel("Frequency (Hz)")
     ax2.set_ylabel("Tone Stack Insertion (dB)")
     ax2.set_xlim(20, 50000)
-    ax2.set_ylim(-14.5, 1.0)
+    ax2.set_ylim(-16.5, 1.0)
     ax2.xaxis.set_major_formatter(FuncFormatter(fmt_freq))
     ax2.grid(True, which="both")
     ax2.legend(loc="lower left", ncol=2, framealpha=0.96, edgecolor="#CBD5E1", fontsize=8.3)

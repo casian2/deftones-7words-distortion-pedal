@@ -114,10 +114,10 @@ RV3_r  ts_node_b ts_mid_top { 250k * BASS_POS + 10 }
 RV4_hi ts_mid_top ts_mid_wip { 10k * (1 - MID_POS) + 10 }
 RV4_lo ts_mid_wip vref       { 10k * MID_POS + 10 }
 
-* --- Stage 3B: EQ Recovery Gain (U2B, +12.7dB) + Master LEVEL & Output ---
+* --- Stage 3B: EQ Recovery Gain (U2B, +8.0dB / 2.5x High-Headroom) + Master LEVEL ---
 R10  tone_out vref 1Meg
 XU2B tone_out u2b_inn vcc 0 u2b_out TL072_SEC
-R12  u2b_out u2b_inn 33k
+R12  u2b_out u2b_inn 15k
 C15  u2b_out u2b_inn 470p
 R11  u2b_inn st3_cap 10k
 C14  st3_cap vref 1u
