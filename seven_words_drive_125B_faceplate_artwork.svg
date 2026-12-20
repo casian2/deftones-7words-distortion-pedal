@@ -1,0 +1,307 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <defs>
+    <style>
+      .h1 { font: bold 4.3px 'DejaVu Sans', Helvetica, Arial, sans-serif; fill: #161A22; text-anchor: middle; }
+      .h2 { font: 2.6px 'DejaVu Sans', Helvetica, Arial, sans-serif; fill: #4A5568; text-anchor: middle; }
+      .v-title { font: bold 2.7px 'DejaVu Sans', Helvetica, Arial, sans-serif; fill: #1E2430; text-anchor: middle; }
+      .v-sub { font: 2.1px 'DejaVu Sans', Helvetica, Arial, sans-serif; fill: #5A6577; text-anchor: middle; }
+      .ruler { font: 2.2px 'DejaVu Sans', Helvetica, Arial, sans-serif; fill: #1A1A1A; text-anchor: middle; }
+      .knob-lbl { font: bold 3.3px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.25px; }
+      .mini-lbl { font: bold 2.35px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.15px; }
+      .jack-lbl { font: bold 2.75px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.2px; }
+      .wordmark { font: 900 8.2px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.65px; }
+      .submark { font: bold 2.9px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.75px; }
+      .micro { font: bold 1.85px 'DejaVu Sans', Helvetica, Arial, sans-serif; text-anchor: middle; letter-spacing: 0.35px; }
+    </style>
+  </defs>
+
+  <!-- Pure White A4 Page -->
+  <rect x="0" y="0" width="210" height="297" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <text x="105" y="14.5" class="h1">7-WORDS / ADRENALINE '95 DRIVE — 1:1 HAMMOND 125B FACEPLATE ARTWORK</text>
+  <text x="105" y="19.5" class="h2">Exact 1:1 mm Scale (ISO A4)  |  Aligned to Rev 2 Drill Template &amp; 3D CAD  |  Hide layer "drill-guides" before Tayda UV print</text>
+
+  <!-- 100.0 mm Horizontal Calibration Ruler -->
+  <g id="calibration-ruler" stroke="#111111" stroke-width="0.30">
+    <line x1="55" y1="30" x2="155" y2="30"/>
+    <line x1="55" y1="30" x2="55" y2="26.8"/>
+    <text x="55" y="25.8" class="ruler" stroke="none">0</text>
+    <line x1="60" y1="30" x2="60" y2="28.2"/>
+    <line x1="65" y1="30" x2="65" y2="26.8"/>
+    <line x1="70" y1="30" x2="70" y2="28.2"/>
+    <line x1="75" y1="30" x2="75" y2="26.8"/>
+    <text x="75" y="25.8" class="ruler" stroke="none">20</text>
+    <line x1="80" y1="30" x2="80" y2="28.2"/>
+    <line x1="85" y1="30" x2="85" y2="26.8"/>
+    <line x1="90" y1="30" x2="90" y2="28.2"/>
+    <line x1="95" y1="30" x2="95" y2="26.8"/>
+    <text x="95" y="25.8" class="ruler" stroke="none">40</text>
+    <line x1="100" y1="30" x2="100" y2="28.2"/>
+    <line x1="105" y1="30" x2="105" y2="26.8"/>
+    <line x1="110" y1="30" x2="110" y2="28.2"/>
+    <line x1="115" y1="30" x2="115" y2="26.8"/>
+    <text x="115" y="25.8" class="ruler" stroke="none">60</text>
+    <line x1="120" y1="30" x2="120" y2="28.2"/>
+    <line x1="125" y1="30" x2="125" y2="26.8"/>
+    <line x1="130" y1="30" x2="130" y2="28.2"/>
+    <line x1="135" y1="30" x2="135" y2="26.8"/>
+    <text x="135" y="25.8" class="ruler" stroke="none">80</text>
+    <line x1="140" y1="30" x2="140" y2="28.2"/>
+    <line x1="145" y1="30" x2="145" y2="26.8"/>
+    <line x1="150" y1="30" x2="150" y2="28.2"/>
+    <line x1="155" y1="30" x2="155" y2="26.8"/>
+    <text x="155" y="25.8" class="ruler" stroke="none">100</text>
+    <text x="105" y="33.5" class="ruler" stroke="none" font-weight="bold">SCALE VERIFICATION RULER: 100.0 mm EXACT (PRINT AT 100% / ACTUAL SIZE)</text>
+  </g>
+
+  <text x="57.00" y="44.0" class="v-title">VARIANT A — TAYDA UV PRINT / DARK FACEPLATE</text>
+  <text x="57.00" y="47.8" class="v-sub">Gunmetal Charcoal (#272B33) · Ivory Ink · Crimson Accent</text>
+  <g id="artwork-uv-gunmetal">
+    <rect x="24.00" y="53.00" width="66.00" height="35.00" fill="#272B33" stroke="#111111" stroke-width="0.35"/>
+    <rect x="26.50" y="55.50" width="61.00" height="30.00" rx="1.5" fill="none" stroke="#5E6778" stroke-width="0.30"/>
+    <text x="40.50" y="62.30" class="jack-lbl" fill="#F5F5F0">OUT</text>
+    <text x="57.00" y="62.30" class="jack-lbl" fill="#E02826">9V DC</text>
+    <g stroke="#E02826" fill="none" stroke-width="0.32">
+      <line x1="52.80" y1="80.30" x2="55.50" y2="80.30"/>
+      <path d="M 57.90 79.00 A 1.5 1.5 0 1 0 57.90 81.60"/>
+      <circle cx="57.00" cy="80.30" r="0.55" fill="#E02826" stroke="none"/>
+      <line x1="57.55" y1="80.30" x2="61.20" y2="80.30"/>
+    </g>
+    <text x="51.40" y="81.10" class="micro" fill="#E02826">+</text>
+    <text x="62.60" y="81.10" class="micro" fill="#E02826">-</text>
+    <text x="73.50" y="62.30" class="jack-lbl" fill="#F5F5F0">IN</text>
+    <rect x="24.00" y="88.00" width="66.00" height="122.00" rx="4.00" ry="4.00" fill="#272B33" stroke="#111111" stroke-width="0.40"/>
+    <rect x="26.80" y="90.80" width="60.40" height="116.40" rx="2.2" ry="2.2" fill="none" stroke="#5E6778" stroke-width="0.35"/>
+    <path d="M 31.00 92.50 L 28.50 92.50 L 28.50 95.00" fill="none" stroke="#E02826" stroke-width="0.45"/>
+    <path d="M 83.00 92.50 L 85.50 92.50 L 85.50 95.00" fill="none" stroke="#E02826" stroke-width="0.45"/>
+    <path d="M 31.00 205.50 L 28.50 205.50 L 28.50 203.00" fill="none" stroke="#E02826" stroke-width="0.45"/>
+    <path d="M 83.00 205.50 L 85.50 205.50 L 85.50 203.00" fill="none" stroke="#E02826" stroke-width="0.45"/>
+    <text x="40.50" y="95.20" class="jack-lbl" fill="#F5F5F0">OUT</text>
+    <path d="M 39.40 92.40 L 40.50 91.40 L 41.60 92.40" fill="none" stroke="#F5F5F0" stroke-width="0.32"/>
+    <text x="57.00" y="95.20" class="jack-lbl" fill="#E02826">9V</text>
+    <path d="M 55.90 92.40 L 57.00 91.40 L 58.10 92.40" fill="none" stroke="#E02826" stroke-width="0.32"/>
+    <text x="73.50" y="95.20" class="jack-lbl" fill="#F5F5F0">IN</text>
+    <path d="M 72.40 92.40 L 73.50 91.40 L 74.60 92.40" fill="none" stroke="#F5F5F0" stroke-width="0.32"/>
+    <line x1="33.69" y1="121.75" x2="32.56" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="31.77" y1="118.60" x2="30.63" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="31.48" y1="114.92" x2="30.29" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="32.89" y1="111.52" x2="31.92" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="35.69" y1="109.12" x2="35.15" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="39.28" y1="108.26" x2="39.28" y2="106.66" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="42.87" y1="109.12" x2="43.41" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="45.67" y1="111.52" x2="46.64" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="47.08" y1="114.92" x2="48.27" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="46.79" y1="118.60" x2="47.93" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="44.87" y1="121.75" x2="46.00" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="45.38" cy="109.01" r="0.65" fill="#E02826"/>
+    <text x="39.28" y="105.46" class="knob-lbl" fill="#F5F5F0">GAIN</text>
+    <line x1="51.47" y1="121.75" x2="50.34" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="49.55" y1="118.60" x2="48.41" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="49.26" y1="114.92" x2="48.07" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="50.67" y1="111.52" x2="49.70" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="53.47" y1="109.12" x2="52.93" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="57.06" y1="108.26" x2="57.06" y2="106.66" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="60.65" y1="109.12" x2="61.19" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="63.45" y1="111.52" x2="64.42" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="64.86" y1="114.92" x2="66.05" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="64.57" y1="118.60" x2="65.71" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="62.65" y1="121.75" x2="63.78" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="63.16" cy="109.01" r="0.65" fill="#E02826"/>
+    <text x="57.06" y="105.46" class="knob-lbl" fill="#F5F5F0">TREBLE</text>
+    <line x1="69.25" y1="121.75" x2="68.12" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="67.33" y1="118.60" x2="66.19" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="67.04" y1="114.92" x2="65.85" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="68.45" y1="111.52" x2="67.48" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="71.25" y1="109.12" x2="70.71" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="74.84" y1="108.26" x2="74.84" y2="106.66" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="78.43" y1="109.12" x2="78.97" y2="108.05" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="81.23" y1="111.52" x2="82.20" y2="110.81" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="82.64" y1="114.92" x2="83.83" y2="114.74" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="82.35" y1="118.60" x2="83.49" y2="118.97" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="80.43" y1="121.75" x2="81.56" y2="122.88" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="79.11" cy="107.78" r="0.65" fill="#E02826"/>
+    <text x="74.84" y="105.46" class="knob-lbl" fill="#F5F5F0">LEVEL</text>
+    <line x1="34.96" y1="140.80" x2="33.83" y2="141.93" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="33.04" y1="137.65" x2="31.90" y2="138.02" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="32.75" y1="133.97" x2="31.56" y2="133.79" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="34.16" y1="130.57" x2="33.19" y2="129.86" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="36.96" y1="128.17" x2="36.42" y2="127.10" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="40.55" y1="127.31" x2="40.55" y2="125.71" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="44.14" y1="128.17" x2="44.68" y2="127.10" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="46.94" y1="130.57" x2="47.91" y2="129.86" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="48.35" y1="133.97" x2="49.54" y2="133.79" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="48.06" y1="137.65" x2="49.20" y2="138.02" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="46.14" y1="140.80" x2="47.27" y2="141.93" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="44.82" cy="126.83" r="0.65" fill="#E02826"/>
+    <text x="40.55" y="147.81" class="knob-lbl" fill="#F5F5F0">BASS</text>
+    <line x1="67.98" y1="140.80" x2="66.85" y2="141.93" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="66.06" y1="137.65" x2="64.92" y2="138.02" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="65.77" y1="133.97" x2="64.58" y2="133.79" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="67.18" y1="130.57" x2="66.21" y2="129.86" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="69.98" y1="128.17" x2="69.44" y2="127.10" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="73.57" y1="127.31" x2="73.57" y2="125.71" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="77.16" y1="128.17" x2="77.70" y2="127.10" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="79.96" y1="130.57" x2="80.93" y2="129.86" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="81.37" y1="133.97" x2="82.56" y2="133.79" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="81.08" y1="137.65" x2="82.22" y2="138.02" stroke="#A9B4C6" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="79.16" y1="140.80" x2="80.29" y2="141.93" stroke="#F5F5F0" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="79.67" cy="128.06" r="0.65" fill="#E02826"/>
+    <text x="73.57" y="147.81" class="knob-lbl" fill="#F5F5F0">MID</text>
+    <text x="57.06" y="128.41" class="mini-lbl" fill="#F5F5F0">TIGHT</text>
+    <text x="57.06" y="144.41" class="mini-lbl" fill="#A9B4C6">FAT</text>
+    <circle cx="57.06" cy="135.21" r="5.3" fill="none" stroke="#5E6778" stroke-width="0.28"/>
+    <text x="57.00" y="155.00" class="wordmark" fill="#F5F5F0">7-WORDS</text>
+    <rect x="32.50" y="157.10" width="49.00" height="1.05" fill="#E02826"/>
+    <text x="57.00" y="161.50" class="submark" fill="#E02826">ADRENALINE '95</text>
+    <text x="57.00" y="164.20" class="micro" fill="#A9B4C6">HIGH-GAIN ANALOG DISTORTION</text>
+    <circle cx="56.42" cy="170.77" r="4.6" fill="none" stroke="#E02826" stroke-width="0.50"/>
+    <circle cx="57.00" cy="194.00" r="9.8" fill="none" stroke="#5E6778" stroke-width="0.35" stroke-dasharray="2.0,1.2"/>
+    <text x="57.00" y="206.20" class="micro" fill="#A9B4C6">TRUE BYPASS  ·  9V DC</text>
+  </g>
+  <g id="drill-guides-artwork-uv-gunmetal" stroke="#38BDF8" fill="none" stroke-width="0.22" stroke-dasharray="1.0,0.8">
+    <circle cx="39.28" cy="116.16" r="3.75"/>
+    <circle cx="57.06" cy="116.16" r="3.75"/>
+    <circle cx="74.84" cy="116.16" r="3.75"/>
+    <circle cx="40.55" cy="135.21" r="3.75"/>
+    <circle cx="73.57" cy="135.21" r="3.75"/>
+    <circle cx="57.06" cy="135.21" r="3.25"/>
+    <circle cx="56.42" cy="170.77" r="2.60"/>
+    <circle cx="57.00" cy="194.00" r="6.10"/>
+    <circle cx="40.50" cy="70.50" r="4.75"/>
+    <circle cx="57.00" cy="70.50" r="6.10"/>
+    <circle cx="73.50" cy="70.50" r="4.75"/>
+    <line x1="21.00" y1="88.00" x2="93.00" y2="88.00"/>
+  </g>
+
+  <text x="153.00" y="44.0" class="v-title">VARIANT B — CLEAR WATERSLIDE DECAL (RAW / LIGHT BOX)</text>
+  <text x="153.00" y="47.8" class="v-sub">Transparent Background · Deep Black Ink · Crimson Accent</text>
+  <g id="artwork-clear-decal">
+    <rect x="120.00" y="53.00" width="66.00" height="35.00" fill="none" stroke="#111111" stroke-width="0.35"/>
+    <rect x="122.50" y="55.50" width="61.00" height="30.00" rx="1.5" fill="none" stroke="#333A46" stroke-width="0.30"/>
+    <text x="136.50" y="62.30" class="jack-lbl" fill="#12151C">OUT</text>
+    <text x="153.00" y="62.30" class="jack-lbl" fill="#C81E1E">9V DC</text>
+    <g stroke="#C81E1E" fill="none" stroke-width="0.32">
+      <line x1="148.80" y1="80.30" x2="151.50" y2="80.30"/>
+      <path d="M 153.90 79.00 A 1.5 1.5 0 1 0 153.90 81.60"/>
+      <circle cx="153.00" cy="80.30" r="0.55" fill="#C81E1E" stroke="none"/>
+      <line x1="153.55" y1="80.30" x2="157.20" y2="80.30"/>
+    </g>
+    <text x="147.40" y="81.10" class="micro" fill="#C81E1E">+</text>
+    <text x="158.60" y="81.10" class="micro" fill="#C81E1E">-</text>
+    <text x="169.50" y="62.30" class="jack-lbl" fill="#12151C">IN</text>
+    <rect x="120.00" y="88.00" width="66.00" height="122.00" rx="4.00" ry="4.00" fill="none" stroke="#111111" stroke-width="0.40"/>
+    <rect x="122.80" y="90.80" width="60.40" height="116.40" rx="2.2" ry="2.2" fill="none" stroke="#333A46" stroke-width="0.35"/>
+    <path d="M 127.00 92.50 L 124.50 92.50 L 124.50 95.00" fill="none" stroke="#C81E1E" stroke-width="0.45"/>
+    <path d="M 179.00 92.50 L 181.50 92.50 L 181.50 95.00" fill="none" stroke="#C81E1E" stroke-width="0.45"/>
+    <path d="M 127.00 205.50 L 124.50 205.50 L 124.50 203.00" fill="none" stroke="#C81E1E" stroke-width="0.45"/>
+    <path d="M 179.00 205.50 L 181.50 205.50 L 181.50 203.00" fill="none" stroke="#C81E1E" stroke-width="0.45"/>
+    <text x="136.50" y="95.20" class="jack-lbl" fill="#12151C">OUT</text>
+    <path d="M 135.40 92.40 L 136.50 91.40 L 137.60 92.40" fill="none" stroke="#12151C" stroke-width="0.32"/>
+    <text x="153.00" y="95.20" class="jack-lbl" fill="#C81E1E">9V</text>
+    <path d="M 151.90 92.40 L 153.00 91.40 L 154.10 92.40" fill="none" stroke="#C81E1E" stroke-width="0.32"/>
+    <text x="169.50" y="95.20" class="jack-lbl" fill="#12151C">IN</text>
+    <path d="M 168.40 92.40 L 169.50 91.40 L 170.60 92.40" fill="none" stroke="#12151C" stroke-width="0.32"/>
+    <line x1="129.69" y1="121.75" x2="128.56" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="127.77" y1="118.60" x2="126.63" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="127.48" y1="114.92" x2="126.29" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="128.89" y1="111.52" x2="127.92" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="131.69" y1="109.12" x2="131.15" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="135.28" y1="108.26" x2="135.28" y2="106.66" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="138.87" y1="109.12" x2="139.41" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="141.67" y1="111.52" x2="142.64" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="143.08" y1="114.92" x2="144.27" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="142.79" y1="118.60" x2="143.93" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="140.87" y1="121.75" x2="142.00" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="141.38" cy="109.01" r="0.65" fill="#C81E1E"/>
+    <text x="135.28" y="105.46" class="knob-lbl" fill="#12151C">GAIN</text>
+    <line x1="147.47" y1="121.75" x2="146.34" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="145.55" y1="118.60" x2="144.41" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="145.26" y1="114.92" x2="144.07" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="146.67" y1="111.52" x2="145.70" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="149.47" y1="109.12" x2="148.93" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="153.06" y1="108.26" x2="153.06" y2="106.66" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="156.65" y1="109.12" x2="157.19" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="159.45" y1="111.52" x2="160.42" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="160.86" y1="114.92" x2="162.05" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="160.57" y1="118.60" x2="161.71" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="158.65" y1="121.75" x2="159.78" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="159.16" cy="109.01" r="0.65" fill="#C81E1E"/>
+    <text x="153.06" y="105.46" class="knob-lbl" fill="#12151C">TREBLE</text>
+    <line x1="165.25" y1="121.75" x2="164.12" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="163.33" y1="118.60" x2="162.19" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="163.04" y1="114.92" x2="161.85" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="164.45" y1="111.52" x2="163.48" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="167.25" y1="109.12" x2="166.71" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="170.84" y1="108.26" x2="170.84" y2="106.66" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="174.43" y1="109.12" x2="174.97" y2="108.05" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="177.23" y1="111.52" x2="178.20" y2="110.81" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="178.64" y1="114.92" x2="179.83" y2="114.74" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="178.35" y1="118.60" x2="179.49" y2="118.97" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="176.43" y1="121.75" x2="177.56" y2="122.88" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="175.11" cy="107.78" r="0.65" fill="#C81E1E"/>
+    <text x="170.84" y="105.46" class="knob-lbl" fill="#12151C">LEVEL</text>
+    <line x1="130.96" y1="140.80" x2="129.83" y2="141.93" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="129.04" y1="137.65" x2="127.90" y2="138.02" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="128.75" y1="133.97" x2="127.56" y2="133.79" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="130.16" y1="130.57" x2="129.19" y2="129.86" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="132.96" y1="128.17" x2="132.42" y2="127.10" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="136.55" y1="127.31" x2="136.55" y2="125.71" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="140.14" y1="128.17" x2="140.68" y2="127.10" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="142.94" y1="130.57" x2="143.91" y2="129.86" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="144.35" y1="133.97" x2="145.54" y2="133.79" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="144.06" y1="137.65" x2="145.20" y2="138.02" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="142.14" y1="140.80" x2="143.27" y2="141.93" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="140.82" cy="126.83" r="0.65" fill="#C81E1E"/>
+    <text x="136.55" y="147.81" class="knob-lbl" fill="#12151C">BASS</text>
+    <line x1="163.98" y1="140.80" x2="162.85" y2="141.93" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="162.06" y1="137.65" x2="160.92" y2="138.02" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="161.77" y1="133.97" x2="160.58" y2="133.79" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="163.18" y1="130.57" x2="162.21" y2="129.86" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="165.98" y1="128.17" x2="165.44" y2="127.10" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="169.57" y1="127.31" x2="169.57" y2="125.71" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <line x1="173.16" y1="128.17" x2="173.70" y2="127.10" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="175.96" y1="130.57" x2="176.93" y2="129.86" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="177.37" y1="133.97" x2="178.56" y2="133.79" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="177.08" y1="137.65" x2="178.22" y2="138.02" stroke="#4A5568" stroke-width="0.24" stroke-linecap="round"/>
+    <line x1="175.16" y1="140.80" x2="176.29" y2="141.93" stroke="#12151C" stroke-width="0.42" stroke-linecap="round"/>
+    <circle cx="175.67" cy="128.06" r="0.65" fill="#C81E1E"/>
+    <text x="169.57" y="147.81" class="knob-lbl" fill="#12151C">MID</text>
+    <text x="153.06" y="128.41" class="mini-lbl" fill="#12151C">TIGHT</text>
+    <text x="153.06" y="144.41" class="mini-lbl" fill="#4A5568">FAT</text>
+    <circle cx="153.06" cy="135.21" r="5.3" fill="none" stroke="#333A46" stroke-width="0.28"/>
+    <text x="153.00" y="155.00" class="wordmark" fill="#12151C">7-WORDS</text>
+    <rect x="128.50" y="157.10" width="49.00" height="1.05" fill="#C81E1E"/>
+    <text x="153.00" y="161.50" class="submark" fill="#C81E1E">ADRENALINE '95</text>
+    <text x="153.00" y="164.20" class="micro" fill="#4A5568">HIGH-GAIN ANALOG DISTORTION</text>
+    <circle cx="152.43" cy="170.77" r="4.6" fill="none" stroke="#C81E1E" stroke-width="0.50"/>
+    <circle cx="153.00" cy="194.00" r="9.8" fill="none" stroke="#333A46" stroke-width="0.35" stroke-dasharray="2.0,1.2"/>
+    <text x="153.00" y="206.20" class="micro" fill="#4A5568">TRUE BYPASS  ·  9V DC</text>
+  </g>
+  <g id="drill-guides-artwork-clear-decal" stroke="#0284C7" fill="none" stroke-width="0.22" stroke-dasharray="1.0,0.8">
+    <circle cx="135.28" cy="116.16" r="3.75"/>
+    <circle cx="153.06" cy="116.16" r="3.75"/>
+    <circle cx="170.84" cy="116.16" r="3.75"/>
+    <circle cx="136.55" cy="135.21" r="3.75"/>
+    <circle cx="169.57" cy="135.21" r="3.75"/>
+    <circle cx="153.06" cy="135.21" r="3.25"/>
+    <circle cx="152.43" cy="170.77" r="2.60"/>
+    <circle cx="153.00" cy="194.00" r="6.10"/>
+    <circle cx="136.50" cy="70.50" r="4.75"/>
+    <circle cx="153.00" cy="70.50" r="6.10"/>
+    <circle cx="169.50" cy="70.50" r="4.75"/>
+    <line x1="117.00" y1="88.00" x2="189.00" y2="88.00"/>
+  </g>
+
+  <g id="footer-notes">
+    <rect x="24" y="222" width="162" height="58" rx="2.5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="0.35"/>
+    <text x="30" y="230" style="font: bold 3.0px 'DejaVu Sans', Helvetica, sans-serif; fill: #181D26;">PRINTING &amp; APPLICATION NOTES (HAMMOND 125B / 1590N1 — REV 2 EXACT)</text>
+    <text x="30" y="236.5" style="font: 2.45px 'DejaVu Sans', Helvetica, sans-serif; fill: #334155;">1. Scale Check: Print at 100% / Actual Size and verify the 100.0 mm ruler above with a physical ruler.</text>
+    <text x="30" y="242.5" style="font: 2.45px 'DejaVu Sans', Helvetica, sans-serif; fill: #334155;">2. Tayda UV Print: Open this SVG in Inkscape/Illustrator, delete/hide the cyan "drill-guides" groups, and export PDF.</text>
+    <text x="30" y="248.5" style="font: 2.45px 'DejaVu Sans', Helvetica, sans-serif; fill: #334155;">3. DIY Waterslide Decal: Print Variant B on clear decal paper (for raw/light box) or Variant A on white decal paper.</text>
+    <text x="30" y="254.5" style="font: 2.45px 'DejaVu Sans', Helvetica, sans-serif; fill: #334155;">4. Crimson Dots on Knobs: Mark the authentic "7 Words" baseline settings (GAIN 6.5, TREBLE 6.5, LEVEL 6, BASS 6, MID 6.5).</text>
+    <text x="30" y="260.5" style="font: 2.45px 'DejaVu Sans', Helvetica, sans-serif; fill: #334155;">5. Rev 2 Clearances: 3PDT Stomp at Y=106.0 mm (+3.40 mm from PCB); North OUT/IN jacks at X=16.5/49.5 mm (+1.60 mm from bosses).</text>
+    <text x="30" y="272.5" style="font: bold 2.3px 'DejaVu Sans', Helvetica, sans-serif; fill: #64748B;">7-Words Drive Open-Source Hardware (MIT License)  ·  github.com/casian2/deftones-7words-distortion-pedal</text>
+  </g>
+</svg>

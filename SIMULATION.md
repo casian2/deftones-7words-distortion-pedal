@@ -10,10 +10,13 @@ All electrical numbers in this project were verified with real batch **Ngspice 4
 # 1. Run batch SPICE simulation (.op, .ac, .tran -> generates .raw waveforms)
 ngspice -b seven_words_drive.cir
 
-# 2. Run KiCad 9 Schematic ERC
+# 2. Regenerate real Ngspice Bode & asymmetric clipping/FFT charts
+python3 scripts/plot_spice_analysis.py
+
+# 3. Run KiCad 9 Schematic ERC
 kicad-cli sch erc --severity-all seven_words_drive.kicad_sch
 
-# 3. Run KiCad 9 PCB DRC with zone refill & schematic parity
+# 4. Run KiCad 9 PCB DRC with zone refill & schematic parity
 kicad-cli pcb drc --refill-zones --schematic-parity seven_words_drive.kicad_pcb
 ```
 
@@ -35,22 +38,27 @@ Simulated at baseline **"7 Words"** knob positions:
 
 ### AC Frequency Response (`20 Hz – 50 kHz`, `seven_words_ac.raw`)
 
-| Frequency | Stage 1 (`st1_out`) | Marshall FMV EQ (`tone_out / tone_in`) | Overall Gain (`fx_out`) | Sonic Function |
-|---|---:|---:|---:|---|
-| **82 Hz** (Low E2) | `+11.35 dB` | `-1.54 dB` | **`+32.03 dB`** | `-11.15 dB` pre-clipping bass tightening → percussive palm-mutes |
-| **250 Hz** | — | `-4.51 dB` | **`+44.53 dB`** | Punchy low-mid body without mud |
-| **650 Hz** | — | `-5.30 dB` | **`+50.71 dB`** | Classic shallow Marshall dip (never over-scooped) |
-| **1.0 kHz** | `+22.50 dB` | `-4.47 dB` | **`+52.93 dB`** | Forward, aggressive *Adrenaline* midrange |
-| **2.5 kHz** (Peak) | — | `-2.54 dB` | **`+55.35 dB`** | Upper-mid JMP-1 / ADA MP-1 pick-attack bark |
-| **5.0–7.0 kHz** | — | `-1.94 dB` (5k) | **`+51.42 dB`** (7k) | Smooth anti-fizz top-end roll-off (`C8 = 220pF`, `C15 = 470pF`) |
+![Real Ngspice AC Frequency Response — TIGHT vs FAT & Marshall FMV EQ](docs/spice_bode_response.png)
 
-### Transient Asymmetric Clipping (`164.8 Hz` E3, `250 mVpk`, `seven_words_tran.raw`)
+| Frequency | Stage 1 (`st1_out`) | Marshall FMV EQ (`tone_out / tone_in`) | Overall Gain (`fx_out`, `TIGHT`) | Sonic Function |
+|---|---:|---:|---:|---|
+| **82 Hz** (Low E2) | `+11.35 dB` | `-1.54 dB` | **`+32.04 dB`** (`+38.36 dB` in `FAT`) | `-11.15 dB` pre-clipping bass tightening (`Δ +6.33 dB` in `FAT`) → percussive palm-mutes |
+| **250 Hz** | — | `-4.51 dB` | **`+44.53 dB`** | Punchy low-mid body without mud |
+| **650 Hz** | — | `-5.30 dB` (`-9.54` to `-4.13 dB` MID sweep) | **`+50.71 dB`** | Classic shallow Marshall dip with `+5.41 dB` `B10K` MID authority |
+| **1.0 kHz** | `+22.50 dB` | `-4.47 dB` | **`+52.93 dB`** | Forward, aggressive *Adrenaline* midrange |
+| **2.57 kHz** (Peak) | — | `-2.54 dB` | **`+55.35 dB`** | Upper-mid JMP-1 / ADA MP-1 pick-attack bark |
+| **5.0–7.0 kHz** | — | `-1.94 dB` (`-4.71` to `-0.53 dB` TREBLE) | **`+51.42 dB`** (7k) | Smooth anti-fizz top-end roll-off (`C8 = 220pF`, `C15 = 470pF`) |
+
+### Transient Asymmetric Clipping & Harmonics (`164.8 Hz` E3, `seven_words_tran.raw`)
+
+![Real Ngspice Asymmetric Clipping Waveforms & FFT Harmonic Spectrum](docs/spice_clipping_waveforms.png)
 
 | Measurement | Measured (`ngspice 45.2`) | Notes |
 |---|---:|---|
-| Positive Clip Peak (`v(clip_node) - v(vref)`) | **`+1.850 V`** | Red 5 mm LED (`D2`) forward knee |
-| Negative Clip Peak (`v(clip_node) - v(vref)`) | **`-1.170 V`** | `2× 1N4148` (`D3+D4`) in series → strong 2nd-harmonic asymmetry |
-| Pedal Output Swing (`fx_out` @ `LEVEL = 6/10`) | **`2.61 Vpp`** (`+1.30 V / -1.31 V`) | Strong boost headroom into clean or edge-of-breakup tube amps |
+| Positive Clip Peak (`v(clip_node) - v(vref)`) | **`+1.86 V`** (`250 mVpk`) | Red 5 mm LED (`D2`) forward knee |
+| Negative Clip Peak (`v(clip_node) - v(vref)`) | **`-1.18 V`** (`250 mVpk`) | `2× 1N4148` (`D3+D4`) in series → asymmetric clipping threshold |
+| Pedal Output Swing (`fx_out` @ `LEVEL = 6/10`) | **`2.61 Vpp`** (`+1.30 V / -1.31 V`) | Strong boost headroom (`THD = 36.0%`, `3f₁ = -10.5 dBc`) into clean/crunch tube amps |
+| Note-Decay Asymmetry (`15 mVpk` clip node) | **`2f₁ = -32.7 dBc`** vs. `3f₁ = -40.6 dBc` | **`+8.0 dB` even-order harmonic dominance** during chord decay (warm 12AX7-style bloom) |
 
 ---
 

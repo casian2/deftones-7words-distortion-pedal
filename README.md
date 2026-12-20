@@ -50,9 +50,15 @@
 |---|---|
 | ![PCB 3D Top View](seven_words_drive_3d_top_iso.png) | ![PCB 3D Bottom View](seven_words_drive_3d_bottom_iso.png) |
 
-| Schematic (KiCad 9 A3 — 0 ERC Errors) |
-|---|
-| ![Schematic](docs/schematic_preview.png) |
+### SPICE Verification & 1:1 Faceplate Artwork
+
+| Real Ngspice 45.2 Bode (`TIGHT` vs. `FAT` + FMV EQ) | Asymmetric Clipping & FFT Harmonics |
+|---|---|
+| ![SPICE Bode Response](docs/spice_bode_response.png) | ![SPICE Clipping & FFT](docs/spice_clipping_waveforms.png) |
+
+| 1:1 Hammond 125B Faceplate Artwork (UV Print & Clear Decal) | Schematic (KiCad 9 A3 — 0 ERC Errors) |
+|---|---|
+| ![Faceplate Artwork](docs/faceplate_artwork_preview.png) | ![Schematic](docs/schematic_preview.png) |
 
 ---
 
@@ -71,8 +77,10 @@ deftones-7words-distortion-pedal/
 ├── seven_words_drive.kicad_pcb                # Native KiCad 9 2-layer PCB (56.0 x 76.0 mm, 125B)
 ├── seven_words_drive.kicad_pro                # KiCad 9 project file
 ├── seven_words_drive.pdf                      # Print-ready A3 schematic PDF
-├── seven_words_drive_125B_drill_template.pdf  # Exact 1:1 A4 Hammond 125B drilling template (vector PDF)
-├── seven_words_drive_125B_drill_template.svg  # Exact 1:1 A4 Hammond 125B drilling template (SVG)
+├── seven_words_drive_125B_drill_template.pdf      # Exact 1:1 A4 Hammond 125B drilling template (vector PDF)
+├── seven_words_drive_125B_drill_template.svg      # Exact 1:1 A4 Hammond 125B drilling template (SVG)
+├── seven_words_drive_125B_faceplate_artwork.pdf   # Exact 1:1 A4 faceplate artwork (UV print + clear decal PDF)
+├── seven_words_drive_125B_faceplate_artwork.svg   # Exact 1:1 layered SVG for Tayda UV print / waterslide decal
 ├── seven_words_drive.cir                      # Complete Ngspice simulation deck (.op / .ac / .tran)
 ├── seven_words_ac.raw / seven_words_tran.raw  # Ngspice AC & transient raw waveform datasets
 ├── seven_words_drive_gerbers.zip              # Ready-to-upload Gerbers + Excellon drill (JLCPCB / PCBWay)
@@ -87,7 +95,9 @@ deftones-7words-distortion-pedal/
 ├── scripts/
 │   ├── build_pedal_cad.py                     # Parametric Build123d 125B enclosure + hardware + PCB assembly
 │   ├── render_pedal_studio.py                 # Z-buffered 3-point studio lighting & cutaway renderer
-│   └── generate_drill_template.py             # Zero-dependency 1:1 A4 PDF drill template generator
+│   ├── generate_drill_template.py             # Zero-dependency 1:1 A4 PDF drill template generator
+│   ├── generate_faceplate_artwork.py          # Exact 1:1 A4 SVG + PDF faceplate artwork generator
+│   └── plot_spice_analysis.py                 # Real Ngspice 45.2 Bode & clipping/FFT chart generator
 ├── 3d_models/                                 # Custom VRML models for Alpha 16 mm pots & mini SPST toggle
 └── docs/                                      # Documentation imagery
 ```
@@ -101,11 +111,13 @@ deftones-7words-distortion-pedal/
 3. **Drill & Assemble 125B Enclosure:** Print [`seven_words_drive_125B_drill_template.pdf`](seven_words_drive_125B_drill_template.pdf) at **100% / Actual Size**, verify both `100.0 mm` rulers, and follow [`BUILD_GUIDE.md`](BUILD_GUIDE.md) for soldering order, 3PDT wiring, and first power-up multimeter checks.
 4. **Simulate & Rebuild Assets:**
    ```bash
-   # Run Ngspice verification (.op / .ac / .tran)
+   # Run Ngspice verification (.op / .ac / .tran) & regenerate Bode/clipping plots
    ngspice -b seven_words_drive.cir
+   python3 scripts/plot_spice_analysis.py
 
-   # Regenerate exact 1:1 A4 Hammond 125B drill template PDF
+   # Regenerate exact 1:1 A4 Hammond 125B drill template & faceplate artwork
    python3 scripts/generate_drill_template.py
+   python3 scripts/generate_faceplate_artwork.py
 
    # Rebuild full 3D 125B CAD assembly (.step/.stl/.glb) & studio renders
    python3 scripts/build_pedal_cad.py
