@@ -24,7 +24,7 @@ Solder all components on the **top (`F.Cu`) component side** first, leaving pote
 
 ## 2. Hammond 125B (`66 × 122 mm`) Enclosure Drilling Template
 
-> **Print-ready 1:1 A4 template included:** Open [`seven_words_drive_125B_drill_template.svg`](seven_words_drive_125B_drill_template.svg) directly at 100% scale, or generate the native vector PDF with `python3 scripts/generate_drill_template.py` → `seven_words_drive_125B_drill_template.pdf`. Always verify both **100.0 mm** calibration rulers with a physical ruler before center-punching!
+> **Print-ready 1:1 A4 template included:** Open [`manufacturing/seven_words_drive_125B_drill_template.svg`](../manufacturing/seven_words_drive_125B_drill_template.svg) or [`manufacturing/seven_words_drive_125B_drill_template.pdf`](../manufacturing/seven_words_drive_125B_drill_template.pdf) at 100% scale (reproducible via `python3 scripts/generate_drill_template.py`). Always verify both **100.0 mm** calibration rulers with a physical ruler before center-punching!
 
 When looking at the **outside top face** of the `66 × 122 mm` lid (top edge = North/jacks, bottom edge = South/footswitch), with the `56 × 76 mm` PCB centered horizontally (`5 mm` side margin) and `18 mm` below the top edge:
 

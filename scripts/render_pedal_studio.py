@@ -13,9 +13,11 @@ import trimesh
 from PIL import Image, ImageDraw, ImageFont
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-GLB_PATH = os.path.join(REPO_ROOT, "seven_words_drive_pedal_assembly.glb")
-OUT_VIEWS = os.path.join(REPO_ROOT, "seven_words_drive_pedal_assembly_views.png")
-OUT_CUTAWAY = os.path.join(REPO_ROOT, "seven_words_drive_pedal_assembly_cutaway.png")
+GLB_PATH = os.path.join(REPO_ROOT, "cad", "seven_words_drive_pedal_assembly.glb")
+IMG_DIR = os.path.join(REPO_ROOT, "docs", "images")
+os.makedirs(IMG_DIR, exist_ok=True)
+OUT_VIEWS = os.path.join(IMG_DIR, "seven_words_drive_pedal_assembly_views.png")
+OUT_CUTAWAY = os.path.join(IMG_DIR, "seven_words_drive_pedal_assembly_cutaway.png")
 
 # Studio material appearance overrides (per-part sRGB base color, roughness/shininess, metallic specular)
 def material_for_node(name: str, fallback_rgb: np.ndarray):

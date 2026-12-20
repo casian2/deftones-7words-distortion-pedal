@@ -92,7 +92,7 @@ Machine-readable CSV version: [`BOM_seven_words_drive.csv`](BOM_seven_words_driv
 ## Cheapest Ordering Strategy (Romania / EU)
 
 1. **One-Stop Ultra-Budget (Best overall price):**
-   - **PCB:** Upload [`seven_words_drive_gerbers.zip`](seven_words_drive_gerbers.zip) to **JLCPCB** (`5 pcs`, 2-layer, `1.6 mm`, 1 oz Cu, HASL — **\$2.00** + economical shipping ~\$10–\$15). You get **5 boards** (build spares or split with bandmates!).
+   - **PCB:** Upload [`manufacturing/seven_words_drive_gerbers.zip`](../manufacturing/seven_words_drive_gerbers.zip) to **JLCPCB** (`5 pcs`, 2-layer, `1.6 mm`, 1 oz Cu, HASL — **\$2.00** + economical shipping ~\$10–\$15). You get **5 boards** (build spares or split with bandmates!).
    - **All Parts + Enclosure:** Order the full cart from **Tayda Electronics** (use their recurring 10–15% coupon code). *Tip: buy `TL072CP` from TME.eu (~€0.38) instead of Tayda (\$1.49) if you're already ordering from TME.*
 2. **Fast EU-Only / Zero Customs Hassle:**
    - Order semiconductors, WIMA MKS2 caps, metal-film resistors, and **Hammond 1590N1** from **TME.eu** (2–3 day courier to Romania, prices in RON/EUR) and Alpha pots / 3PDT / knobs from **Musikding.de** or **BanzaiMusic.com** (Germany).

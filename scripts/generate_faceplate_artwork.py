@@ -29,8 +29,10 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from generate_drill_template import VectorPDF  # noqa: E402
 
-OUT_SVG = os.path.join(REPO_ROOT, "seven_words_drive_125B_faceplate_artwork.svg")
-OUT_PDF = os.path.join(REPO_ROOT, "seven_words_drive_125B_faceplate_artwork.pdf")
+MFG_DIR = os.path.join(REPO_ROOT, "manufacturing")
+os.makedirs(MFG_DIR, exist_ok=True)
+OUT_SVG = os.path.join(MFG_DIR, "seven_words_drive_125B_faceplate_artwork.svg")
+OUT_PDF = os.path.join(MFG_DIR, "seven_words_drive_125B_faceplate_artwork.pdf")
 
 EW, EH, CORNER_R, FLAP_H = 66.0, 122.0, 4.0, 35.0
 

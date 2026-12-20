@@ -541,9 +541,11 @@ if __name__ == "__main__":
     import trimesh
 
     repo_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-    step_out = os.path.join(repo_root, "seven_words_drive_pedal_assembly.step")
-    stl_out = os.path.join(repo_root, "seven_words_drive_pedal_assembly.stl")
-    glb_out = os.path.join(repo_root, "seven_words_drive_pedal_assembly.glb")
+    cad_dir = os.path.join(repo_root, "cad")
+    os.makedirs(cad_dir, exist_ok=True)
+    step_out = os.path.join(cad_dir, "seven_words_drive_pedal_assembly.step")
+    stl_out = os.path.join(cad_dir, "seven_words_drive_pedal_assembly.stl")
+    glb_out = os.path.join(cad_dir, "seven_words_drive_pedal_assembly.glb")
 
     export_step(result, step_out)
     export_stl(result, stl_out, tolerance=0.05)

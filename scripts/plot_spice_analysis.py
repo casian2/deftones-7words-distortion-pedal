@@ -21,8 +21,8 @@ from matplotlib.ticker import FuncFormatter
 from matplotlib.patches import Patch
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CIR_PATH = os.path.join(REPO_ROOT, "seven_words_drive.cir")
-DOCS_DIR = os.path.join(REPO_ROOT, "docs")
+CIR_PATH = os.path.join(REPO_ROOT, "simulation", "seven_words_drive.cir")
+DOCS_DIR = os.path.join(REPO_ROOT, "docs", "images")
 OUT_BODE = os.path.join(DOCS_DIR, "spice_bode_response.png")
 OUT_CLIP = os.path.join(DOCS_DIR, "spice_clipping_waveforms.png")
 

@@ -8,21 +8,21 @@ All electrical numbers in this project were verified with real batch **Ngspice 4
 
 ```bash
 # 1. Run batch SPICE simulation (.op, .ac, .tran -> generates .raw waveforms)
-ngspice -b seven_words_drive.cir
+(cd simulation && ngspice -b seven_words_drive.cir)
 
 # 2. Regenerate real Ngspice Bode & asymmetric clipping/FFT charts
 python3 scripts/plot_spice_analysis.py
 
 # 3. Run KiCad 9 Schematic ERC
-kicad-cli sch erc --severity-all seven_words_drive.kicad_sch
+kicad-cli sch erc --severity-all hardware/seven_words_drive.kicad_sch
 
 # 4. Run KiCad 9 PCB DRC with zone refill & schematic parity
-kicad-cli pcb drc --refill-zones --schematic-parity seven_words_drive.kicad_pcb
+kicad-cli pcb drc --refill-zones --schematic-parity hardware/seven_words_drive.kicad_pcb
 ```
 
 ---
 
-## 2. Ngspice 45.2 Measured Results (`seven_words_drive.cir`)
+## 2. Ngspice 45.2 Measured Results (`simulation/seven_words_drive.cir`)
 
 Simulated at baseline **"7 Words"** knob positions:  
 `GAIN = 0.65`, `BASS = 0.60`, `MID = 0.65`, `TREBLE = 0.65`, `LEVEL = 0.60`, `TIGHT = OPEN (C4 = 100 nF)`, `V_in = 9.0 V DC`, bridge humbucker source (`R_pickup = 10 kΩ`, `250 mVpk` @ `164.8 Hz` E3).
@@ -38,7 +38,7 @@ Simulated at baseline **"7 Words"** knob positions:
 
 ### AC Frequency Response (`20 Hz – 50 kHz`, `seven_words_ac.raw`)
 
-![Real Ngspice AC Frequency Response — TIGHT vs FAT & Marshall FMV EQ](docs/spice_bode_response.png)
+![Real Ngspice AC Frequency Response — TIGHT vs FAT & Marshall FMV EQ](images/spice_bode_response.png)
 
 | Frequency | Stage 1 (`st1_out`) | Marshall FMV EQ (`tone_out / tone_in`) | Overall Gain (`fx_out`, `TIGHT`) | Sonic Function |
 |---|---:|---:|---:|---|
@@ -51,7 +51,7 @@ Simulated at baseline **"7 Words"** knob positions:
 
 ### Transient Asymmetric Clipping & Harmonics (`164.8 Hz` E3, `seven_words_tran.raw`)
 
-![Real Ngspice Asymmetric Clipping Waveforms & FFT Harmonic Spectrum](docs/spice_clipping_waveforms.png)
+![Real Ngspice Asymmetric Clipping Waveforms & FFT Harmonic Spectrum](images/spice_clipping_waveforms.png)
 
 | Measurement | Measured (`ngspice 45.2`) | Notes |
 |---|---:|---|
@@ -64,8 +64,8 @@ Simulated at baseline **"7 Words"** knob positions:
 
 ## 3. Modding & Experimenting in SPICE
 
-Edit the `.param` lines at the top of [`seven_words_drive.cir`](seven_words_drive.cir) to audition tone mods before building:
-- **Test FAT mode (`135 Hz`):** Uncomment `* C4B st1_cap vref 150n` in `seven_words_drive.cir`.
+Edit the `.param` lines at the top of [`simulation/seven_words_drive.cir`](../simulation/seven_words_drive.cir) to audition tone mods before building:
+- **Test FAT mode (`135 Hz`):** Uncomment `* C4B st1_cap vref 150n` in `simulation/seven_words_drive.cir`.
 - **Symmetrical Marshall Guv'nor clipping:** Replace `D3+D4` with a second `DLED_RED` antiparallel to `D2` (`±1.85 V` higher headroom, cleaner crunch).
 - **Heavier Nu-Metal / Recto Scoop:** Reduce `MID_POS` from `0.65` to `0.20` and increase `BASS_POS` to `0.75`.
 
@@ -73,5 +73,5 @@ Edit the `.param` lines at the top of [`seven_words_drive.cir`](seven_words_driv
 
 ## 4. KiCad 9.0.8 ECAD Verification Summary
 
-- **Schematic ERC (`seven_words_drive.kicad_sch`):** `0` errors, `0` electrical warnings.
-- **PCB DRC (`seven_words_drive.kicad_pcb`):** `0` errors, `0` unconnected nets, `0` schematic parity mismatches, `0` clearance/silkscreen/courtyard/isolated-copper violations.
+- **Schematic ERC (`hardware/seven_words_drive.kicad_sch`):** `0` errors, `0` electrical warnings.
+- **PCB DRC (`hardware/seven_words_drive.kicad_pcb`):** `0` errors, `0` unconnected nets, `0` schematic parity mismatches, `0` clearance/silkscreen/courtyard/isolated-copper violations.

@@ -9,7 +9,9 @@ Output:  seven_words_drive_125B_drill_template.pdf (ISO A4, exact 72/25.4 pt/mm)
 import os
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT_PDF = os.path.join(REPO_ROOT, "seven_words_drive_125B_drill_template.pdf")
+MFG_DIR = os.path.join(REPO_ROOT, "manufacturing")
+os.makedirs(MFG_DIR, exist_ok=True)
+OUT_PDF = os.path.join(MFG_DIR, "seven_words_drive_125B_drill_template.pdf")
 PT_PER_MM = 72.0 / 25.4
 PAGE_W_MM = 210.0
 PAGE_H_MM = 297.0
