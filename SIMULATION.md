@@ -1,0 +1,69 @@
+# SPICE Simulation & ECAD Verification — 7-Words Drive (Deftones-Inspired Pedal)
+
+All electrical numbers in this project were verified with real batch **Ngspice 45.2** and **KiCad 9.0.8 CLI** checks—zero synthetic or hand-drawn curves.
+
+---
+
+## 1. Reproducing the Verification Locally
+
+```bash
+# 1. Run batch SPICE simulation (.op, .ac, .tran -> generates .raw waveforms)
+ngspice -b seven_words_drive.cir
+
+# 2. Run KiCad 9 Schematic ERC
+kicad-cli sch erc --severity-all seven_words_drive.kicad_sch
+
+# 3. Run KiCad 9 PCB DRC with zone refill & schematic parity
+kicad-cli pcb drc --refill-zones --schematic-parity seven_words_drive.kicad_pcb
+```
+
+---
+
+## 2. Ngspice 45.2 Measured Results (`seven_words_drive.cir`)
+
+Simulated at baseline **"7 Words"** knob positions:  
+`GAIN = 0.65`, `BASS = 0.60`, `MID = 0.65`, `TREBLE = 0.65`, `LEVEL = 0.60`, `TIGHT = OPEN (C4 = 100 nF)`, `V_in = 9.0 V DC`, bridge humbucker source (`R_pickup = 10 kΩ`, `250 mVpk` @ `164.8 Hz` E3).
+
+### DC Operating Point (`.op`)
+
+| Node / Metric | Measured (`ngspice 45.2`) | Target / Status |
+|---|---:|---|
+| Supply Current (`-I(V9V)`) | **7.51 mA** | Low-current 9V PSA friendly (`PASS`) |
+| `VREF` & Op-Amp Outputs (`U1A, U1B, U2A, U2B`) | **4.282 V** | Centered `VCC/2`, zero DC saturation (`PASS`) |
+| Output DC Offset (`V(fx_out)`) | **0.000 V** | Pop-free AC coupling (`PASS`) |
+| 9V Rail RC Filter (`R15=47Ω, C17=100µF`) | `fc = 35.2 Hz`, `Q = 0.5`, `0 dB` peaking | Verified via `gemcad_power_and_spice_calc` (`PASS`) |
+
+### AC Frequency Response (`20 Hz – 50 kHz`, `seven_words_ac.raw`)
+
+| Frequency | Stage 1 (`st1_out`) | Marshall FMV EQ (`tone_out / tone_in`) | Overall Gain (`fx_out`) | Sonic Function |
+|---|---:|---:|---:|---|
+| **82 Hz** (Low E2) | `+11.35 dB` | `-1.54 dB` | **`+32.03 dB`** | `-11.15 dB` pre-clipping bass tightening → percussive palm-mutes |
+| **250 Hz** | — | `-4.51 dB` | **`+44.53 dB`** | Punchy low-mid body without mud |
+| **650 Hz** | — | `-5.30 dB` | **`+50.71 dB`** | Classic shallow Marshall dip (never over-scooped) |
+| **1.0 kHz** | `+22.50 dB` | `-4.47 dB` | **`+52.93 dB`** | Forward, aggressive *Adrenaline* midrange |
+| **2.5 kHz** (Peak) | — | `-2.54 dB` | **`+55.35 dB`** | Upper-mid JMP-1 / ADA MP-1 pick-attack bark |
+| **5.0–7.0 kHz** | — | `-1.94 dB` (5k) | **`+51.42 dB`** (7k) | Smooth anti-fizz top-end roll-off (`C8 = 220pF`, `C15 = 470pF`) |
+
+### Transient Asymmetric Clipping (`164.8 Hz` E3, `250 mVpk`, `seven_words_tran.raw`)
+
+| Measurement | Measured (`ngspice 45.2`) | Notes |
+|---|---:|---|
+| Positive Clip Peak (`v(clip_node) - v(vref)`) | **`+1.850 V`** | Red 5 mm LED (`D2`) forward knee |
+| Negative Clip Peak (`v(clip_node) - v(vref)`) | **`-1.170 V`** | `2× 1N4148` (`D3+D4`) in series → strong 2nd-harmonic asymmetry |
+| Pedal Output Swing (`fx_out` @ `LEVEL = 6/10`) | **`2.61 Vpp`** (`+1.30 V / -1.31 V`) | Strong boost headroom into clean or edge-of-breakup tube amps |
+
+---
+
+## 3. Modding & Experimenting in SPICE
+
+Edit the `.param` lines at the top of [`seven_words_drive.cir`](seven_words_drive.cir) to audition tone mods before building:
+- **Test FAT mode (`135 Hz`):** Uncomment `* C4B st1_cap vref 150n` in `seven_words_drive.cir`.
+- **Symmetrical Marshall Guv'nor clipping:** Replace `D3+D4` with a second `DLED_RED` antiparallel to `D2` (`±1.85 V` higher headroom, cleaner crunch).
+- **Heavier Nu-Metal / Recto Scoop:** Reduce `MID_POS` from `0.65` to `0.20` and increase `BASS_POS` to `0.75`.
+
+---
+
+## 4. KiCad 9.0.8 ECAD Verification Summary
+
+- **Schematic ERC (`seven_words_drive.kicad_sch`):** `0` errors, `0` electrical warnings.
+- **PCB DRC (`seven_words_drive.kicad_pcb`):** `0` errors, `0` unconnected nets, `0` schematic parity mismatches, `0` clearance/silkscreen/courtyard/isolated-copper violations.

@@ -1,0 +1,25 @@
+# KiCad temporary, lock, and backup files
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+sym-lib-table.bak
+fp-lib-table.bak
+_autosave-*
+
+# SPICE logs & temp outputs
+*.log
+*.tmp
+
+# Intermediate CAD cutaway / debug exports
+*_section.stl
+*_section_views.png
+
+# OS / Editor clutter
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

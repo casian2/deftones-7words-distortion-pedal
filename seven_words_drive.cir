@@ -1,0 +1,171 @@
+* ============================================================================
+* 7-WORDS / ADRENALINE '95 DRIVE (Deftones - "7 Words" Guitar Distortion Pedal)
+* Complete Ngspice Simulation Deck (DC Operating Point, AC EQ Sweep, Transient)
+* Matches seven_words_drive.kicad_sch Rev 1.0 component-for-component.
+*
+* Baseline "7 Words" Knob Settings (0.01 .. 0.99):
+*   GAIN_POS = 0.65 (medium-high 90s JMP-1/ADA MP-1 rhythm crunch)
+*   BASS_POS = 0.60 (solid, tight low-end)
+*   MID_POS  = 0.65 (forward aggressive upper-mid bark)
+*   TREB_POS = 0.65 (bright, raspy pick attack)
+*   LVL_POS  = 0.60 (unity+ output boost)
+*   TIGHT    = OPEN (C4 = 100nF -> fc = 339 Hz tight palm-mutes)
+* ============================================================================
+
+.param GAIN_POS = 0.65
+.param TREB_POS = 0.65
+.param BASS_POS = 0.60
+.param MID_POS  = 0.65
+.param LVL_POS  = 0.60
+
+* --- Diode Models [datasheet-derived standard SPICE parameters] ---
+.model D1N5817  D(IS=31.6u N=1.08 RS=0.05 CJO=190p VJ=0.35 M=0.45 BV=20)
+.model D1N4148  D(IS=2.52n N=1.752 RS=0.568 CJO=4p VJ=0.7 M=0.4 BV=100)
+.model DLED_RED D(IS=1.0e-20 N=1.82 RS=5.0 CJO=15p VJ=1.6 M=0.33 BV=5)
+
+* --- Behavioral TL072 Dual JFET Op-Amp Macromodel [TI datasheet] ---
+* JFET input (1e12 Ohm), Aol=200k (106dB), GBW=3MHz (fp1=15Hz),
+* Output swing: (VEE + 1.5V) to (VCC - 1.5V), Rout=125 Ohm.
+.subckt TL072_SEC inp inn vcc vee out
+Rin inp inn 1e12
+Bgain n1 0 V = 2e5 * V(inp, inn)
+Rpole n1 n2 1k
+Cpole n2 0 10.6u
+* Smooth rail-limited output stage (matches TL072 +/-1.5V headroom on 9V rail)
+Bclamp n3 0 V = min(max(V(n2), V(vee)+1.5), V(vcc)-1.5)
+Rout n3 out 125
+Iquiesc vcc vee 1.4m
+.ends TL072_SEC
+
+* --- Power Supply (9V DC Center-Negative) & VREF Virtual Ground ---
+V9V  vin_9v 0 DC 9.0
+D1   vin_9v vprot D1N5817
+* Status LED active branch (fed before R15 to avoid VCC droop)
+R16  vprot led_a 4.7k
+D5   led_a 0 DLED_RED
+* Main Rail RC Filter (fc = 35.2 Hz, Q = 0.5)
+R15  vprot vcc 47
+C17  vcc 0 100u
+C18  vcc 0 100n
+C19  vcc 0 100n
+* VREF (~4.21V = VCC/2) Divider + Stiff Bypass
+R17  vcc vref 10k
+R18  vref 0 10k
+C20  vref 0 100u
+C21  vref 0 100n
+
+* --- Guitar Input Source (Bridge Humbucker: 10k source Z, 250mVpk @ 164.8Hz E3) ---
+* AC 1.0 for small-signal frequency response; SIN(0 0.25 164.8) for transient clipping
+Vguitar gtr_src 0 DC 0 AC 1.0 SIN(0 0.25 164.8)
+Rpickup gtr_src fx_in 10k
+R0      fx_in 0 1Meg
+
+* --- Stage 1: Tight Pre-Emphasis Input Stage (U1A, Av1 = 15.5x / +23.8dB) ---
+C1   fx_in in_buf 22n
+R2   in_buf u1a_inp 2.2k
+C2   u1a_inp 0 100p
+R1   u1a_inp vref 1Meg
+XU1A u1a_inp u1a_inn vcc 0 st1_out TL072_SEC
+R3   st1_out u1a_inn 68k
+C3   st1_out u1a_inn 100p
+R4   u1a_inn st1_cap 4.7k
+C4   st1_cap vref 100n
+* SW2 TIGHT/FAT: uncomment C4B below for FAT mode (fc = 135 Hz)
+* C4B st1_cap vref 150n
+
+* --- Interstage GAIN Pot (RV1 A100K) + Treble Bleed (C6 220pF) ---
+C5     st1_out gain_top 47n
+RV1_hi gain_top gain_wiper { 100k * (1 - GAIN_POS) + 10 }
+RV1_lo gain_wiper vref     { 100k * GAIN_POS + 10 }
+C6     gain_top gain_wiper 220p
+
+* --- Stage 2: High-Gain Drive (U1B, Av2 = 46.5x / +33.3dB) + Asym Clipping ---
+R5   gain_wiper u1b_inp 10k
+XU1B u1b_inp u1b_inn vcc 0 u1b_out TL072_SEC
+R7   u1b_out u1b_inn 100k
+C8   u1b_out u1b_inn 220p
+R6   u1b_inn st2_cap 2.2k
+C7   st2_cap vref 220n
+
+* Asymmetric LED (+1.85V) vs 2x 1N4148 (-1.35V) Hard Clipping Network
+C9   u1b_out clip_pre 1u
+R8   clip_pre clip_node 2.2k
+R8B  clip_node vref 100k
+D2   clip_node vref DLED_RED
+D4   d_mid clip_node D1N4148
+D3   vref d_mid D1N4148
+C10  clip_node vref 4.7n
+
+* --- Stage 3A: Cathode-Follower Buffer (U2A) + Marshall FMV 3-Band EQ ---
+XU2A clip_node tone_in vcc 0 tone_in TL072_SEC
+C11  tone_in ts_treb_top 2.2n
+R9   tone_in ts_node_a 6.8k
+C12  ts_node_a ts_node_b 100n
+C13  ts_node_a ts_mid_wip 100n
+
+* RV2 TREBLE (B50K)
+RV2_hi ts_treb_top tone_out { 50k * (1 - TREB_POS) + 10 }
+RV2_lo tone_out ts_node_b   { 50k * TREB_POS + 10 }
+
+* RV3 BASS (A250K wired as CW-increasing rheostat: pin 2+3=NODE_B, pin 1=MID_CW)
+RV3_r  ts_node_b ts_mid_top { 250k * BASS_POS + 10 }
+
+* RV4 MID (B10K: pin 3=ts_mid_top, pin 2=ts_mid_wip, pin 1=vref)
+RV4_hi ts_mid_top ts_mid_wip { 10k * (1 - MID_POS) + 10 }
+RV4_lo ts_mid_wip vref       { 10k * MID_POS + 10 }
+
+* --- Stage 3B: EQ Recovery Gain (U2B, +12.7dB) + Master LEVEL & Output ---
+R10  tone_out vref 1Meg
+XU2B tone_out u2b_inn vcc 0 u2b_out TL072_SEC
+R12  u2b_out u2b_inn 33k
+C15  u2b_out u2b_inn 470p
+R11  u2b_inn st3_cap 10k
+C14  st3_cap vref 1u
+
+C16    u2b_out lvl_top 10u
+RV5_hi lvl_top lvl_wiper { 100k * (1 - LVL_POS) + 10 }
+RV5_lo lvl_wiper 0       { 100k * LVL_POS + 10 }
+R13    lvl_wiper fx_out 1k
+R14    fx_out 0 100k
+Ramp   fx_out 0 1Meg
+
+* --- Batch Analyses & Measurements ---
+.control
+  set filetype=binary
+  echo "=== 1. DC OPERATING POINT ==="
+  op
+  print v(vcc) v(vref) v(st1_out) v(u1b_out) v(tone_in) v(u2b_out)
+
+  echo "=== 2. AC FREQUENCY RESPONSE (20Hz..50kHz) ==="
+  ac dec 40 20 50k
+  let gain_db = vdb(fx_out)
+  let eq_db = vdb(tone_out) - vdb(tone_in)
+  let st1_db = vdb(st1_out)
+  meas ac st1_82hz_db   FIND st1_db  AT=82
+  meas ac st1_1khz_db   FIND st1_db  AT=1000
+  meas ac gain_82hz_db  FIND gain_db AT=82
+  meas ac gain_250hz_db FIND gain_db AT=250
+  meas ac gain_650hz_db FIND gain_db AT=650
+  meas ac gain_1khz_db  FIND gain_db AT=1000
+  meas ac gain_2k5_db   FIND gain_db AT=2500
+  meas ac gain_7khz_db  FIND gain_db AT=7000
+  meas ac eq_82hz_db    FIND eq_db   AT=82
+  meas ac eq_250hz_db   FIND eq_db   AT=250
+  meas ac eq_650hz_db   FIND eq_db   AT=650
+  meas ac eq_1khz_db    FIND eq_db   AT=1000
+  meas ac eq_2k5_db     FIND eq_db   AT=2500
+  meas ac eq_5khz_db    FIND eq_db   AT=5000
+  write seven_words_ac.raw v(fx_out) v(tone_out) v(tone_in) v(st1_out)
+
+  echo "=== 3. TRANSIENT ASYMMETRIC CLIPPING (E3 164.8Hz, 250mVpk) ==="
+  tran 10u 30m 5m
+  let vclip_ac = v(clip_node) - v(vref)
+  meas tran vclip_pos MAX vclip_ac FROM=15m TO=30m
+  meas tran vclip_neg MIN vclip_ac FROM=15m TO=30m
+  meas tran vout_pos  MAX v(fx_out) FROM=15m TO=30m
+  meas tran vout_neg  MIN v(fx_out) FROM=15m TO=30m
+  meas tran vout_pp   PP  v(fx_out) FROM=15m TO=30m
+  write seven_words_tran.raw v(fx_in) v(clip_node) v(vref) v(fx_out)
+  quit 0
+.endc
+.end

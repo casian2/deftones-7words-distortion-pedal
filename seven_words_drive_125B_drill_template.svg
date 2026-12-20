@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+  <style>
+    .title { font: bold 4.4px Helvetica, Arial, sans-serif; fill: #1a1f2e; text-anchor: middle; }
+    .sub { font: 3.0px Helvetica, Arial, sans-serif; fill: #555966; text-anchor: middle; }
+    .warn-b { font: bold 3.0px Helvetica, Arial, sans-serif; fill: #bf1414; text-anchor: middle; }
+    .warn-t { font: 2.5px Helvetica, Arial, sans-serif; fill: #401818; text-anchor: middle; }
+    .lbl { font: bold 2.6px Helvetica, Arial, sans-serif; fill: #14141a; text-anchor: middle; }
+    .sublbl { font: 2.1px Helvetica, Arial, sans-serif; fill: #555566; text-anchor: middle; }
+    .note-b { font: bold 2.3px Helvetica, Arial, sans-serif; fill: #1a59c7; }
+    .pcb-t { font: bold 2.0px Helvetica, Arial, sans-serif; fill: #268538; text-anchor: middle; }
+    .ruler-t { font: 2.2px Helvetica, Arial, sans-serif; fill: #111; text-anchor: middle; }
+    .ruler-b { font: bold 2.2px Helvetica, Arial, sans-serif; fill: #111; text-anchor: middle; }
+    .tbl-h { font: bold 2.4px Helvetica, Arial, sans-serif; fill: #333a4d; }
+    .tbl-r { font: 2.35px Helvetica, Arial, sans-serif; fill: #1e1e26; }
+  </style>
+
+  <!-- White A4 background -->
+  <rect x="0" y="0" width="210" height="297" fill="#ffffff"/>
+
+  <!-- Header -->
+  <text x="105" y="16" class="title">7-WORDS / ADRENALINE '95 DRIVE — HAMMOND 125B (1590N1) 1:1 DRILLING TEMPLATE</text>
+  <text x="105" y="21.5" class="sub">Deftones "7 Words" Open-Source Guitar Pedal  |  PCB: 56.0 × 76.0 mm  |  Scale: EXACT 1:1 (ISO A4)</text>
+
+  <!-- 1:1 Scale Warning Banner -->
+  <rect x="18" y="25" width="174" height="10.5" fill="#fcf0f0" stroke="#d12424" stroke-width="0.45"/>
+  <text x="105" y="29.8" class="warn-b">IMPORTANT: PRINT AT 100% / ACTUAL SIZE (DISABLE "FIT TO PAGE")!</text>
+  <text x="105" y="33.6" class="warn-t">Verify BOTH 100.0 mm calibration rulers below with a real ruler BEFORE center-punching your 125B enclosure.</text>
+
+  <!-- Horizontal 100.0 mm Calibration Ruler (X = 55..155, Y = 44) -->
+  <g stroke="#0d0d0d" stroke-width="0.35">
+    <line x1="55" y1="44" x2="155" y2="44"/>
+    <line x1="55" y1="44" x2="55" y2="40.5"/><line x1="60" y1="44" x2="60" y2="42"/>
+    <line x1="65" y1="44" x2="65" y2="40.5"/><line x1="70" y1="44" x2="70" y2="42"/>
+    <line x1="75" y1="44" x2="75" y2="40.5"/><line x1="80" y1="44" x2="80" y2="42"/>
+    <line x1="85" y1="44" x2="85" y2="40.5"/><line x1="90" y1="44" x2="90" y2="42"/>
+    <line x1="95" y1="44" x2="95" y2="40.5"/><line x1="100" y1="44" x2="100" y2="42"/>
+    <line x1="105" y1="44" x2="105" y2="40.5"/><line x1="110" y1="44" x2="110" y2="42"/>
+    <line x1="115" y1="44" x2="115" y2="40.5"/><line x1="120" y1="44" x2="120" y2="42"/>
+    <line x1="125" y1="44" x2="125" y2="40.5"/><line x1="130" y1="44" x2="130" y2="42"/>
+    <line x1="135" y1="44" x2="135" y2="40.5"/><line x1="140" y1="44" x2="140" y2="42"/>
+    <line x1="145" y1="44" x2="145" y2="40.5"/><line x1="150" y1="44" x2="150" y2="42"/>
+    <line x1="155" y1="44" x2="155" y2="40.5"/>
+  </g>
+  <text x="55" y="39.6" class="ruler-b">0</text>
+  <text x="75" y="39.6" class="ruler-t">20</text>
+  <text x="95" y="39.6" class="ruler-t">40</text>
+  <text x="115" y="39.6" class="ruler-t">60</text>
+  <text x="135" y="39.6" class="ruler-t">80</text>
+  <text x="155" y="39.6" class="ruler-b">100</text>
+  <text x="105" y="47.4" class="ruler-b">HORIZONTAL SCALE CHECK: 100.0 mm EXACT</text>
+
+  <!-- Vertical 100.0 mm Calibration Ruler (X = 178, Y = 96..196) -->
+  <g stroke="#0d0d0d" stroke-width="0.35">
+    <line x1="178" y1="96" x2="178" y2="196"/>
+    <line x1="178" y1="96" x2="181.5" y2="96"/><line x1="178" y1="101" x2="180" y2="101"/>
+    <line x1="178" y1="106" x2="181.5" y2="106"/><line x1="178" y1="111" x2="180" y2="111"/>
+    <line x1="178" y1="116" x2="181.5" y2="116"/><line x1="178" y1="121" x2="180" y2="121"/>
+    <line x1="178" y1="126" x2="181.5" y2="126"/><line x1="178" y1="131" x2="180" y2="131"/>
+    <line x1="178" y1="136" x2="181.5" y2="136"/><line x1="178" y1="141" x2="180" y2="141"/>
+    <line x1="178" y1="146" x2="181.5" y2="146"/><line x1="178" y1="151" x2="180" y2="151"/>
+    <line x1="178" y1="156" x2="181.5" y2="156"/><line x1="178" y1="161" x2="180" y2="161"/>
+    <line x1="178" y1="166" x2="181.5" y2="166"/><line x1="178" y1="171" x2="180" y2="171"/>
+    <line x1="178" y1="176" x2="181.5" y2="176"/><line x1="178" y1="181" x2="180" y2="181"/>
+    <line x1="178" y1="186" x2="181.5" y2="186"/><line x1="178" y1="191" x2="180" y2="191"/>
+    <line x1="178" y1="196" x2="181.5" y2="196"/>
+  </g>
+  <text x="182.5" y="96.8" style="font: bold 2.2px Helvetica,sans-serif;">0 mm</text>
+  <text x="182.5" y="116.8" style="font: 2.2px Helvetica,sans-serif;">20 mm</text>
+  <text x="182.5" y="136.8" style="font: 2.2px Helvetica,sans-serif;">40 mm</text>
+  <text x="182.5" y="156.8" style="font: 2.2px Helvetica,sans-serif;">60 mm</text>
+  <text x="182.5" y="176.8" style="font: 2.2px Helvetica,sans-serif;">80 mm</text>
+  <text x="182.5" y="196.8" style="font: bold 2.2px Helvetica,sans-serif;">100 mm</text>
+  <text x="180" y="91.5" style="font: bold 2.1px Helvetica,sans-serif;">VERT CHECK:</text>
+  <text x="180" y="94.2" style="font: bold 2.1px Helvetica,sans-serif;">100.0 mm</text>
+
+  <!-- North Side-Wall Fold-Over Flap (X = 72..138, Y = 57..92) -->
+  <rect x="72" y="57" width="66" height="35" fill="#f5f8fc" stroke="#222533" stroke-width="0.45"/>
+  <text x="105" y="61" class="sublbl" style="font-weight:bold; fill:#3b486b;">NORTH JACK WALL (66.0 × 35.0 mm)</text>
+
+  <!-- Fold Line -->
+  <line x1="67" y1="92" x2="143" y2="92" stroke="#1a59c7" stroke-width="0.4" stroke-dasharray="2.0,1.5"/>
+  <text x="65.5" y="93" class="note-b" text-anchor="end">FOLD 90° →</text>
+  <text x="144.5" y="93" class="note-b" text-anchor="start">← TOP EDGE OF 125B LID</text>
+
+  <!-- North Wall Holes: OUT (X=88.5, Y=74.5, Ø9.5), 9V DC (X=105, Y=74.5, Ø12.2), IN (X=121.5, Y=74.5, Ø9.5) -->
+  <g>
+    <circle cx="88.5" cy="74.5" r="4.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+    <line x1="81.75" y1="74.5" x2="95.25" y2="74.5" stroke="#d11f1f" stroke-width="0.2"/>
+    <line x1="88.5" y1="67.75" x2="88.5" y2="81.25" stroke="#d11f1f" stroke-width="0.2"/>
+    <circle cx="88.5" cy="74.5" r="0.55" fill="#d11f1f"/>
+    <text x="88.5" y="66.5" class="lbl">OUT (J2)</text>
+    <text x="88.5" y="84.5" class="sublbl">Ø 9.5 mm</text>
+
+    <circle cx="105" cy="74.5" r="6.1" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+    <line x1="96.9" y1="74.5" x2="113.1" y2="74.5" stroke="#d11f1f" stroke-width="0.2"/>
+    <line x1="105" y1="66.4" x2="105" y2="82.6" stroke="#d11f1f" stroke-width="0.2"/>
+    <circle cx="105" cy="74.5" r="0.55" fill="#d11f1f"/>
+    <text x="105" y="65.5" class="lbl">9V DC (J3)</text>
+    <text x="105" y="85.8" class="sublbl">Ø 12.2 mm</text>
+
+    <circle cx="121.5" cy="74.5" r="4.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+    <line x1="114.75" y1="74.5" x2="128.25" y2="74.5" stroke="#d11f1f" stroke-width="0.2"/>
+    <line x1="121.5" y1="67.75" x2="121.5" y2="81.25" stroke="#d11f1f" stroke-width="0.2"/>
+    <circle cx="121.5" cy="74.5" r="0.55" fill="#d11f1f"/>
+    <text x="121.5" y="66.5" class="lbl">IN (J1)</text>
+    <text x="121.5" y="84.5" class="sublbl">Ø 9.5 mm</text>
+  </g>
+
+  <!-- Main 125B Lid Outline: 66.0 x 122.0 mm (X=72..138, Y=92..214, R=4mm) -->
+  <rect x="72" y="92" width="66" height="122" rx="4" ry="4" fill="#ffffff" stroke="#0d0d0d" stroke-width="0.55"/>
+  <!-- Inner Usable Cavity (60 x 116 mm) -->
+  <rect x="75" y="95" width="60" height="116" fill="none" stroke="#b8b8c2" stroke-width="0.2" stroke-dasharray="1.5,1.5"/>
+  <!-- PCB Outline (56 x 76 mm: X=77..133, Y=110..186) -->
+  <rect x="77" y="110" width="56" height="76" fill="none" stroke="#269440" stroke-width="0.25" stroke-dasharray="2.5,1.5"/>
+  <text x="105" y="108.5" class="pcb-t">PCB OUTLINE (56.0 × 76.0 mm)</text>
+  <!-- Centerline -->
+  <line x1="105" y1="92" x2="105" y2="214" stroke="#d6d6e0" stroke-width="0.15" stroke-dasharray="3,2"/>
+
+  <!-- Top Knob Row (Y = 92 + 28.16 = 120.16): GAIN (87.28), TREBLE (105.06), LEVEL (122.84) -->
+  <!-- GAIN -->
+  <circle cx="87.28" cy="120.16" r="7.5" fill="none" stroke="#b8b8bf" stroke-width="0.18" stroke-dasharray="1.2,1.2"/>
+  <circle cx="87.28" cy="120.16" r="3.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="81.53" y1="120.16" x2="93.03" y2="120.16" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="87.28" y1="114.41" x2="87.28" y2="125.91" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="87.28" cy="120.16" r="0.55" fill="#d11f1f"/>
+  <text x="87.28" y="113.5" class="lbl">GAIN</text>
+  <text x="87.28" y="129.8" class="sublbl">Ø 7.5 mm</text>
+
+  <!-- TREBLE -->
+  <circle cx="105.06" cy="120.16" r="7.5" fill="none" stroke="#b8b8bf" stroke-width="0.18" stroke-dasharray="1.2,1.2"/>
+  <circle cx="105.06" cy="120.16" r="3.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="99.31" y1="120.16" x2="110.81" y2="120.16" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="105.06" y1="114.41" x2="105.06" y2="125.91" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="105.06" cy="120.16" r="0.55" fill="#d11f1f"/>
+  <text x="105.06" y="113.5" class="lbl">TREBLE</text>
+  <text x="105.06" y="129.8" class="sublbl">Ø 7.5 mm</text>
+
+  <!-- LEVEL -->
+  <circle cx="122.84" cy="120.16" r="7.5" fill="none" stroke="#b8b8bf" stroke-width="0.18" stroke-dasharray="1.2,1.2"/>
+  <circle cx="122.84" cy="120.16" r="3.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="117.09" y1="120.16" x2="128.59" y2="120.16" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="122.84" y1="114.41" x2="122.84" y2="125.91" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="122.84" cy="120.16" r="0.55" fill="#d11f1f"/>
+  <text x="122.84" y="113.5" class="lbl">LEVEL</text>
+  <text x="122.84" y="129.8" class="sublbl">Ø 7.5 mm</text>
+
+  <!-- Middle Row (Y = 92 + 47.21 = 139.21): BASS (88.55), TIGHT (105.06), MID (121.57) -->
+  <!-- BASS -->
+  <circle cx="88.55" cy="139.21" r="7.5" fill="none" stroke="#b8b8bf" stroke-width="0.18" stroke-dasharray="1.2,1.2"/>
+  <circle cx="88.55" cy="139.21" r="3.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="82.80" y1="139.21" x2="94.30" y2="139.21" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="88.55" y1="133.46" x2="88.55" y2="144.96" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="88.55" cy="139.21" r="0.55" fill="#d11f1f"/>
+  <text x="88.55" y="149.2" class="lbl">BASS</text>
+  <text x="88.55" y="152.0" class="sublbl">Ø 7.5 mm</text>
+
+  <!-- TIGHT/FAT Toggle -->
+  <circle cx="105.06" cy="139.21" r="3.25" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="99.81" y1="139.21" x2="110.31" y2="139.21" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="105.06" y1="133.96" x2="105.06" y2="144.46" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="105.06" cy="139.21" r="0.55" fill="#d11f1f"/>
+  <text x="105.06" y="147.8" class="lbl">TIGHT/FAT</text>
+  <text x="105.06" y="150.6" class="sublbl">Ø 6.5 mm</text>
+
+  <!-- MID -->
+  <circle cx="121.57" cy="139.21" r="7.5" fill="none" stroke="#b8b8bf" stroke-width="0.18" stroke-dasharray="1.2,1.2"/>
+  <circle cx="121.57" cy="139.21" r="3.75" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="115.82" y1="139.21" x2="127.32" y2="139.21" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="121.57" y1="133.46" x2="121.57" y2="144.96" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="121.57" cy="139.21" r="0.55" fill="#d11f1f"/>
+  <text x="121.57" y="149.2" class="lbl">MID</text>
+  <text x="121.57" y="152.0" class="sublbl">Ø 7.5 mm</text>
+
+  <!-- STATUS LED (X = 72 + 32.425 = 104.425, Y = 92 + 82.77 = 174.77) -->
+  <circle cx="104.425" cy="174.77" r="4.0" fill="none" stroke="#3f73cc" stroke-width="0.2" stroke-dasharray="1.0,1.0"/>
+  <circle cx="104.425" cy="174.77" r="2.6" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="99.825" y1="174.77" x2="109.025" y2="174.77" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="104.425" y1="170.17" x2="104.425" y2="179.37" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="104.425" cy="174.77" r="0.55" fill="#d11f1f"/>
+  <text x="104.425" y="168.5" class="lbl">STATUS LED</text>
+  <text x="104.425" y="182.2" class="sublbl">Ø 5.2 mm (Ø 8.0 bezel)</text>
+
+  <!-- 3PDT STOMP SWITCH (X = 105.0, Y = 92 + 106.0 = 198.0, Ø 12.2 mm) -->
+  <circle cx="105" cy="198" r="6.1" fill="none" stroke="#0d0d0d" stroke-width="0.35"/>
+  <line x1="96.9" y1="198" x2="113.1" y2="198" stroke="#d11f1f" stroke-width="0.2"/>
+  <line x1="105" y1="189.9" x2="105" y2="206.1" stroke="#d11f1f" stroke-width="0.2"/>
+  <circle cx="105" cy="198" r="0.55" fill="#d11f1f"/>
+  <text x="105" y="209.5" class="lbl">3PDT STOMP</text>
+  <text x="105" y="212.3" class="sublbl">Ø 12.2 mm</text>
+
+  <!-- Outer Dimension Lines -->
+  <g stroke="#595966" stroke-width="0.22">
+    <line x1="72" y1="218.5" x2="138" y2="218.5"/>
+    <line x1="72" y1="216.5" x2="72" y2="220.5"/>
+    <line x1="138" y1="216.5" x2="138" y2="220.5"/>
+    <line x1="64" y1="92" x2="64" y2="214"/>
+    <line x1="62" y1="92" x2="66" y2="92"/>
+    <line x1="62" y1="214" x2="66" y2="214"/>
+  </g>
+  <text x="105" y="222.5" class="ruler-b">66.0 mm (125B WIDTH)</text>
+  <text x="61" y="152" style="font: bold 2.4px Helvetica,sans-serif; fill:#3d3d4a; text-anchor:end;">122.0 mm</text>
+  <text x="61" y="155" style="font: 2.1px Helvetica,sans-serif; fill:#595966; text-anchor:end;">(125B H)</text>
+
+  <!-- Drill Coordinates Table -->
+  <line x1="18" y1="229" x2="192" y2="229" stroke="#333340" stroke-width="0.35"/>
+  <text x="18" y="233" style="font: bold 2.7px Helvetica,sans-serif; fill:#1a1f2e;">EXACT DRILL COORDINATES (ORIGIN = TOP-LEFT CORNER OF 66 × 122 mm 125B LID)</text>
+  <text x="18" y="237.8" class="tbl-h">Control / Feature</text>
+  <text x="54" y="237.8" class="tbl-h">X (mm)</text>
+  <text x="76" y="237.8" class="tbl-h">Y (mm)</text>
+  <text x="100" y="237.8" class="tbl-h">Drill Dia.</text>
+  <text x="126" y="237.8" class="tbl-h">Hardware / Notes</text>
+  <line x1="18" y1="239.2" x2="192" y2="239.2" stroke="#666" stroke-width="0.2"/>
+
+  <text x="18" y="243.2" class="tbl-r">GAIN (RV1)</text><text x="54" y="243.2" class="tbl-r">15.28</text><text x="76" y="243.2" class="tbl-r">28.16</text><text x="100" y="243.2" class="tbl-r">7.5 mm</text><text x="126" y="243.2" class="tbl-r">Alpha 16 mm pot (M7 bushing; 15 mm knob)</text>
+  <text x="18" y="247.4" class="tbl-r">TREBLE (RV2)</text><text x="54" y="247.4" class="tbl-r">33.06</text><text x="76" y="247.4" class="tbl-r">28.16</text><text x="100" y="247.4" class="tbl-r">7.5 mm</text><text x="126" y="247.4" class="tbl-r">Alpha 16 mm pot (M7 bushing; 15 mm knob)</text>
+  <text x="18" y="251.6" class="tbl-r">LEVEL (RV5)</text><text x="54" y="251.6" class="tbl-r">50.84</text><text x="76" y="251.6" class="tbl-r">28.16</text><text x="100" y="251.6" class="tbl-r">7.5 mm</text><text x="126" y="251.6" class="tbl-r">Alpha 16 mm pot (M7 bushing; 15 mm knob)</text>
+  <text x="18" y="255.8" class="tbl-r">BASS (RV3)</text><text x="54" y="255.8" class="tbl-r">16.55</text><text x="76" y="255.8" class="tbl-r">47.21</text><text x="100" y="255.8" class="tbl-r">7.5 mm</text><text x="126" y="255.8" class="tbl-r">Alpha 16 mm pot (M7 bushing; 15 mm knob)</text>
+  <text x="18" y="260.0" class="tbl-r">TIGHT / FAT (SW2)</text><text x="54" y="260.0" class="tbl-r">33.06</text><text x="76" y="260.0" class="tbl-r">47.21</text><text x="100" y="260.0" class="tbl-r">6.5 mm</text><text x="126" y="260.0" class="tbl-r">Mini SPST toggle switch (1/4 in bushing)</text>
+  <text x="18" y="264.2" class="tbl-r">MID (RV4)</text><text x="54" y="264.2" class="tbl-r">49.57</text><text x="76" y="264.2" class="tbl-r">47.21</text><text x="100" y="264.2" class="tbl-r">7.5 mm</text><text x="126" y="264.2" class="tbl-r">Alpha 16 mm pot (M7 bushing; 15 mm knob)</text>
+  <text x="18" y="268.4" class="tbl-r">STATUS LED (D5)</text><text x="54" y="268.4" class="tbl-r">32.43</text><text x="76" y="268.4" class="tbl-r">82.77</text><text x="100" y="268.4" class="tbl-r">5.2 / 8.0 mm</text><text x="126" y="268.4" class="tbl-r">5.2 mm bare LED, or 8.0 mm for bezel</text>
+  <text x="18" y="272.6" class="tbl-r">3PDT STOMP (SW1)</text><text x="54" y="272.6" class="tbl-r">33.00</text><text x="76" y="272.6" class="tbl-r">106.00</text><text x="100" y="272.6" class="tbl-r">12.2 mm</text><text x="126" y="272.6" class="tbl-r">Standard 3PDT latching footswitch (M12)</text>
+  <text x="18" y="276.8" class="tbl-r">North Wall: OUT / 9V / IN</text><text x="54" y="276.8" class="tbl-r">16.5 / 33 / 49.5</text><text x="76" y="276.8" class="tbl-r">17.5 from top</text><text x="100" y="276.8" class="tbl-r">9.5 / 12.2 / 9.5</text><text x="126" y="276.8" class="tbl-r">1/4 in TS jacks + isolated 2.1 mm DC jack</text>
+
+  <text x="105" y="286" style="font: 2.2px Helvetica,sans-serif; fill:#70707d; text-anchor:middle;">7-WORDS / ADRENALINE '95 DRIVE (MIT Open-Source Hardware) — Cut on outer line, fold on blue dashed line, tape to 125B.</text>
+</svg>

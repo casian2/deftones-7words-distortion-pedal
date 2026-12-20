@@ -1,0 +1,41 @@
+Category,RefDes,Value,Package / Spec,Qty,Est_Unit_USD,Est_Line_USD,Est_Line_RON,Cheapest_Supplier,Search_Keyword,Circuit_Role
+Resistors,"R0, R1, R10",1M,1/4W Metal Film 1%,3,0.015,0.04,0.21,Tayda / TME,1M 1/4W 1% Metal Film,Anti-pop pulldown & high-Z op-amp VREF bias
+Resistors,"R2, R6, R8",2.2k,1/4W Metal Film 1%,3,0.015,0.04,0.21,Tayda / TME,2.2K 1/4W 1% Metal Film,"RF stopper, Stage 2 gain shunt, clipping series R"
+Resistors,R3,68k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,68K 1/4W 1% Metal Film,Stage 1 feedback resistor (Av1 = 15.5x)
+Resistors,R4,4.7k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,4.7K 1/4W 1% Metal Film,Stage 1 tight HPF shunt (339 Hz / 135 Hz)
+Resistors,"R5, R11, R17, R18",10k,1/4W Metal Film 1%,4,0.015,0.06,0.28,Tayda / TME,10K 1/4W 1% Metal Film,"Stage 2 stopper, Stage 3 shunt, VREF 1/2-VCC divider"
+Resistors,"R7, R8B, R14",100k,1/4W Metal Film 1%,3,0.015,0.04,0.21,Tayda / TME,100K 1/4W 1% Metal Film,"Stage 2 feedback, clip DC bias, output pulldown"
+Resistors,R9,6.8k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,6.8K 1/4W 1% Metal Film,Marshall FMV tone-stack slope resistor
+Resistors,R12,33k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,33K 1/4W 1% Metal Film,Stage 3 EQ recovery feedback (+12.7 dB)
+Resistors,R13,1k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,1K 1/4W 1% Metal Film,Output series protection resistor
+Resistors,R15,47R,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,47 Ohm 1/4W 1% Metal Film,Power rail RC filter series resistor (fc = 35.2 Hz)
+Resistors,R16,4.7k,1/4W Metal Film 1%,1,0.015,0.01,0.07,Tayda / TME,4.7K 1/4W 1% Metal Film,Status LED current limiter (~1.4 mA)
+Capacitors,"C2, C3",100pF,Ceramic Disc 50V (2.5-5mm),2,0.015,0.03,0.14,Tayda,100pF 50V Ceramic Disc,Input RF filter & Stage 1 HF stability
+Capacitors,"C6, C8",220pF,Ceramic Disc 50V (2.5-5mm),2,0.015,0.03,0.14,Tayda,220pF 50V Ceramic Disc,GAIN bright cap & Stage 2 7.2 kHz anti-fizz LPF
+Capacitors,C15,470pF,Ceramic Disc 50V (2.5-5mm),1,0.015,0.01,0.07,Tayda,470pF 50V Ceramic Disc,Stage 3 10.3 kHz cab-like top-end polish
+Capacitors,C11,2.2nF,Box Film 5mm (Polyester/WIMA),1,0.040,0.04,0.18,Tayda,0.0022uF 100V Box Film,Marshall FMV Treble cap
+Capacitors,C10,4.7nF,Box Film 5mm (Polyester/WIMA),1,0.040,0.04,0.18,Tayda,0.0047uF 100V Box Film,Post-clipping ultrasonic diode fizz filter
+Capacitors,C1,22nF,Box Film 5mm (Polyester/WIMA),1,0.040,0.04,0.18,Tayda,0.022uF 100V Box Film,Input DC-blocking coupling cap
+Capacitors,C5,47nF,Box Film 5mm (Polyester/WIMA),1,0.040,0.04,0.18,Tayda,0.047uF 100V Box Film,Interstage coupling cap into GAIN pot
+Capacitors,"C4, C12, C13, C18, C19, C21",100nF,Box Film 5mm (Polyester/WIMA),6,0.040,0.24,1.10,Tayda,0.1uF 100V Box Film,"Stage 1 tight cap, FMV Bass/Mid caps, IC/VREF decoupling"
+Capacitors,C4B,150nF,Box Film 5mm (Polyester/WIMA),1,0.050,0.05,0.23,Tayda,0.15uF 100V Box Film,TIGHT/FAT voicing cap (135 Hz FAT mode)
+Capacitors,C7,220nF,Box Film 5mm (Polyester/WIMA),1,0.050,0.05,0.23,Tayda,0.22uF 100V Box Film,Stage 2 tight gain-shaping cap (fc = 329 Hz)
+Capacitors,"C9, C14",1uF,Box Film 5mm 63V (or MLCC),2,0.080,0.16,0.74,Tayda,1uF 63V Box Film 5mm,Clipping AC coupler & Stage 3 gain shunt cap
+Capacitors,C16,10uF / 16V+,Electrolytic Radial D5-6.3mm,1,0.040,0.04,0.18,Tayda,10uF 25V Radial Electrolytic,Output DC-blocking coupling cap
+Capacitors,"C17, C20",100uF / 25V,Electrolytic Radial D6.3mm,2,0.050,0.10,0.46,Tayda,100uF 25V Radial Electrolytic,9V VCC rail bulk filter & VREF AC bypass
+Semiconductors,"U1, U2",TL072CP,DIP-8 Dual JFET Op-Amp,2,0.420,0.84,3.86,TME / LCSC,TL072CP (TI DIP-8),Low-noise JFET audio op-amps (4 stages total)
+Semiconductors,"U1, U2 sockets",DIP-8 IC Socket,8-Pin DIP Solder Socket,2,0.030,0.06,0.28,Tayda,8 Pin DIP IC Socket,Heat-safe mounting & easy op-amp swapping
+Semiconductors,D1,1N5817,DO-41 Schottky Diode 1A 20V,1,0.060,0.06,0.28,Tayda / TME,1N5817 Schottky DO-41,Low-drop reverse polarity protection (~0.25V)
+Semiconductors,"D2, D5",Red 5mm LED,Standard Diffused Red LED,2,0.030,0.06,0.28,Tayda,5mm Red Diffused LED,D2: Asym positive clipper (+1.85V); D5: Status LED
+Semiconductors,"D3, D4",1N4148,DO-35 Fast Switching Silicon Diode,2,0.010,0.02,0.09,Tayda / TME,1N4148 DO-35,Asymmetric negative clipping in series (-1.17V)
+Potentiometers,"RV1, RV5",A100K (Log),Alpha 16mm Right-Angle PCB Pot,2,0.550,1.10,5.06,Tayda,Alpha 16mm A100K PCB,GAIN (drive) & LEVEL (master volume)
+Potentiometers,RV2,B50K (Lin),Alpha 16mm Right-Angle PCB Pot,1,0.550,0.55,2.53,Tayda,Alpha 16mm B50K PCB,TREBLE (Marshall FMV tone stack)
+Potentiometers,RV3,A250K (Log),Alpha 16mm Right-Angle PCB Pot,1,0.550,0.55,2.53,Tayda,Alpha 16mm A250K PCB,BASS (Marshall FMV tone stack)
+Potentiometers,RV4,B10K (Lin),Alpha 16mm Right-Angle PCB Pot,1,0.550,0.55,2.53,Tayda,Alpha 16mm B10K PCB,MID (expanded Marshall upper-mid bark)
+Hardware,SW1,3PDT Stomp Switch,Latching Metal Foot Switch,1,2.490,2.49,11.45,Tayda,3PDT Stomp Foot Switch,True Bypass + Status LED switching
+Hardware,SW2,Mini Toggle SPST,SPST On-Off Panel Toggle Switch,1,0.890,0.89,4.09,Tayda,Mini Toggle SPST ON-OFF,TIGHT (339 Hz) / FAT (135 Hz) voicing switch
+Hardware,"J1, J2",6.35mm Mono TS Jack,1/4 inch Open-Frame Mono Jack,2,0.490,0.98,4.51,Tayda,6.35mm 1/4 Mono Phone Jack,Guitar Input & Amplifier Output jacks
+Hardware,J3,2.1mm DC Barrel Jack,Isolated Plastic Center-Neg Jack,1,0.250,0.25,1.15,Tayda,2.1mm DC Power Jack Enclosed,9V DC external power input (Boss PSA)
+Hardware,HDR1 (SW1 PCB),1x9 Pin Header,2.54mm Breakaway Header (or wire),1,0.050,0.05,0.23,Tayda,2.54mm Male Pin Header,Optional neat 3PDT interconnect (or solder wires direct)
+Hardware,KNOB1..5,15mm Guitar Knobs,Davies 1900H Clone / Skirted 6.35mm,5,0.250,1.25,5.75,Tayda,Davies 1900H Clone Knob,"Control knobs for GAIN, TREBLE, LEVEL, BASS, MID"
+Enclosure,ENC1,125B Enclosure,Die-Cast Aluminum 122x66x39.5mm,1,5.290,5.29,24.33,Tayda,125B Bare Aluminum Enclosure,Standard boutique pedal enclosure (Hammond 1590N1 eq.)
